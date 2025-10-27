@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">SignupForm</string>
+    <string name="sugnup">Signup</string>
+    <string name="fullName">Full Name *</string>
+    <string name="address">Address *</string>
+    <string name="mobileNumber">Mobile Number *</string>
+    <string name="country">Country *</string>
+    <string name="ternsAndCondition">Terms and Condition</string>
+    <string name="gender">Gender *</string>
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+    <string name="others">Others</string>
+
+
+    <string-array name="countries">
+        <item>Nepal</item>
+        <item>India</item>
+        <item>Pakistan</item>
+        <item>China</item>
+
+    </string-array>
+
+</resources>

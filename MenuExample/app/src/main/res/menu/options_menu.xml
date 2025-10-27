@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item android:title="Notification"
+        android:icon="@android:drawable/stat_notify_voicemail"
+        android:id="@+id/notification"
+        app:showAsAction="always"/>
+
+    <item android:title="setting"
+        android:icon="@android:drawable/ic_secure"
+        android:id="@+id/setting"
+        app:showAsAction="never"/>
+</menu>
+
